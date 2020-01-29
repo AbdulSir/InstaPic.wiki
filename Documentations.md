@@ -1,0 +1,22 @@
+<h1> Welcome to the InstaPic wiki! </h1>
+
+<h2>**Meeting 1: (Wednesday, Jan 22)** </h2>
+<p>
+Duration: From 10h30 until 12h00 <br />
+Github registration <br />
+Core features/Description/Objective decision <br />
+Creation of the readme.md file. <br />
+</p>
+------------------------------------------------------------------
+<h2>**Meeting 2: (Wednesday, Jan 29)**</h2>
+<p>
+Duration: From 12h00 until
+Deleted the old repo.
+Created a new repo and assigned issues to the team members.
+Issues were assigned based on the sprint 1 requirement.
+Created a new branch and worked on the issues there
+Issues were resolved.
+Pull request was submitted.
+Merged the branch to the master branch.
+</p> 
+
