@@ -22,4 +22,16 @@ Creation of the readme.md file. <br />
 <li>Creating issues for sprint 2 </li>
 </ul>
 </p> 
-
+-------------------------------------------------------------------
+<h2>**Meeting 3: (Thursday, Feb 11)**</h2>
+<p>
+<ul>
+<li>Duration: From 11h30 until 1h30</li>
+<li>Drew the architecture of the application </li>
+<li>Structured our database</li>
+<li>Assigned different tasks to the team members</li>
+<li>Decided to create the login page and the feed page</li>
+<li>The user will be able to upload pictures from the feed page</li>
+<li>Setting up the CI with test infrastructure </li>
+</ul>
+</p> 
