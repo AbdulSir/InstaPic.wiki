@@ -41,12 +41,12 @@ Creation of the readme.md file. <br />
 <p>
 <ul>
 <li>Duration: From 10h00 until 12h00</li>
-<li>Theme: Coding session </li>
+<li>Theme: Coding session: </li>
 <ul>
-<ul> Created default Feed Page. (HTML/CSS)
-<ul> Worked on functions that would allow the uploading and posting of pictures on feed page. (JavaScript)
-<ul> Created the default Login page (HTML/CSS)
-<ul> Created the default Profile Page (HTML/CSS)
+<li> Created default Feed Page. (HTML/CSS)
+<li> Worked on functions that would allow the uploading and posting of pictures on feed page. (JavaScript)
+<li> Created the default Login page (HTML/CSS)
+<li> Created the default Profile Page (HTML/CSS)
 </ul>
 </ul>
 </p> 
