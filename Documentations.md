@@ -35,3 +35,19 @@ Creation of the readme.md file. <br />
 <li>Setting up the CI with test infrastructure </li>
 </ul>
 </p> 
+
+-------------------------------------------------------------------
+<h2>**Meeting 4: (Wednesday, Feb 12)**</h2>
+<p>
+<ul>
+<li>Duration: From 10h00 until 12h00</li>
+<li>Theme: Coding session </li>
+<ul>
+<ol> Created default Feed Page. (HTML/CSS)
+<ol> Worked on functions that would allow the uploading and posting of pictures on feed page. (JavaScript)
+<ol> Created the default Login page (HTML/CSS)
+<ol> Created the default Profile Page (HTML/CSS)
+</ul>
+</ul>
+</p> 
+
