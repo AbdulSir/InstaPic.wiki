@@ -49,5 +49,18 @@ Creation of the readme.md file. <br />
 <li> Created the default Profile Page (HTML/CSS)
 </ul>
 </ul>
-</p> 
+</p>
+-------------------------------------------------------------------
+<h2>**Meeting 5: (Wednesday, March 04)**</h2>
+<p>
+<ul>
+<li>Duration: From 10h00 until 12h00</li>
+<li>Discussed the remaining features </li>
+<li>Went over the mistakes we had in Sprint 2</li>
+<li>Assigned tasks to the team members</li>
+<li>Refactored the profile.html code</li>
+</ul>
+</p>
+
+ 
 
