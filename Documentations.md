@@ -23,7 +23,7 @@ Creation of the readme.md file. <br />
 </ul>
 </p> 
 -------------------------------------------------------------------
-<h2>**Meeting 3: (Thursday, Feb 11)**</h2>
+<h2>**Meeting 3: (Tuesday, Feb 11)**</h2>
 <p>
 <ul>
 <li>Duration: From 11h30 until 1h30</li>
