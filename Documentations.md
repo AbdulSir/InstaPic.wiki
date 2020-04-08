@@ -61,6 +61,12 @@ Creation of the readme.md file. <br />
 <li>Refactored the profile.html code</li>
 </ul>
 </p>
+-------------------------------------------------------------------
+<h2>The discussion of the project's remaining work was discussed in a Facebook group</h2>
+<p>
+
+</p>
+
 
  
 
