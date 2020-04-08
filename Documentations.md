@@ -63,8 +63,19 @@ Creation of the readme.md file. <br />
 </p>
 -------------------------------------------------------------------
 <h2>The discussion of the project's remaining work was discussed in a Facebook group</h2>
-<p>
 
+
+<h2>Project Code was completed during the week of 23 to 29 March</h2>
+<p> During the week, the following was done:
+<ul>
+<li>Django project setup</li>
+<li>Creation of MySQL database (Instapic) and its tables (models.py file) </li>
+<li>Created urls paths (urls.py file)</li>
+<li>Created GET and POST functions that allows posting, uploading and commenting (forms.py and views.py files)</li>
+<li>Tested the GET and POST functions in the python and mysql consoles to see if users and posts are inputed into the database</li>
+<li>Downloaded, modified and used Bootstrap HTML templates according to project needs (sign-in, profile)</li>
+<li>Manually tested user stories (no automated code)</li>
+</ul>
 </p>
 
 
